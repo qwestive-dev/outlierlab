@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "outlierlab"
+version = "0.1.0"
+description = "Reference-batch Isolation Forest scoring and population drift diagnostics"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = ["numpy==2.3.5", "scikit-learn==1.8.0"]
+
+[project.scripts]
+outlierlab = "outlierlab:main"
+
+[tool.setuptools]
+py-modules = ["outlierlab"]
